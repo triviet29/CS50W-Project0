@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <title>Google Advanced Search</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body class="advanced-page">
+
+            <!-- Google Advanced Search logo -->
+            <div class="advanced-logo">
+                <a href="index.html">
+                    <img src="google.png" alt="logo">
+                </a>
+            </div>
+
+            <!-- Advanced Search label and a border line-->
+            <h2>Advanced Search</h2>
+        
+            <!-- Search bar -->
+            <form action="https://www.google.com/search" method="get">
+
+                <div class="form-header">
+                    <label class="find-label">Find pages with...</label>
+                    <label class="todo-label">To do this in the search box</label>
+                </div>
+
+                <!-- First row -->
+                <div class="row">
+                    <label>all these words:</label>
+                    <input type="text" name="as_q" autocomplete="off">
+                    <span>Type the important words: <span class="mono">tri-colour rat terrier</span></span>
+                </div>
+
+                <!-- Second row -->
+                <div class="row">
+                    <label>this exact word or phrase:</label>
+                    <input type="text" name="as_epq" autocomplete="off">
+                    <span>Put exact words in quotes: <span class="mono">rat terrier</span></span>
+                </div>
+
+                <!-- Third row -->
+                <div class="row">
+                    <label>any of these words:</label>
+                    <input type="text" name="as_oq" autocomplete="off">
+                    <span>Type OR between all the words you want: <span class="mono">miniature OR standard</span></span>
+                </div>
+
+                <!-- Last row -->
+                <div class="row">
+                    <label>none of these words:</label>
+                    <input type="text" name="as_eq" autocomplete="off">
+                    <span>Put a minus sign just before words you don't want: <span class="mono">-rodent, -"Jack Russell"</span></span>
+                </div>
+
+                <!-- Advanced Search button -->
+                <div class="advanced-button">
+                    <input type="submit" value="Advanced Search">
+                </div>
+
+            </form>
+
+    </body>
+    
+</html>
